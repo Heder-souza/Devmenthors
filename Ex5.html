@@ -1,0 +1,16 @@
+<script>
+let altura = Number(prompt("Digite sua altura em cm:"));
+let p = parseFloat(prompt("Digite seu peso em kg:"));
+let a = altura / 100
+let imc = p/(a*a);
+
+if (imc <= 18.5) {
+    alert("Abaixo do peso");
+}
+else if (imc > 18.5 && imc < 25) {
+    alert("Peso ideal");
+} else {
+    alert("Acima do peso");
+}
+
+</script>

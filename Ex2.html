@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex2</title>
+</head>
+<body>
+    <label>Digite o valor em R$:</label>
+    <input type="number" name="n1" id="n1"><p></p>
+
+    <label>Digite a cotação atual:</label>
+    <input type="number" name="n2" id="n2"><p></p>
+
+    <button onclick="CalcValor()">Calcular valor convertido</button>
+
+    <p id="r"></p>
+    <script>
+        function CalcValor(){
+            let ValorReais = parseFloat(document.getElementById('n1').value);
+            let Cotacao = parseFloat(document.getElementById('n2').value);
+
+            document.getElementById('r').innerText = "o valor de R$"+ValorReais+" covertido para o dólar fica U$"+(ValorReais/Cotacao).toFixed(2)+" adicionado a taxa de 2% de IOF fica U$"+((ValorReais/Cotacao)/1.02).toFixed(2);
+        }
+
+    </script>
+</body>
+</html>
